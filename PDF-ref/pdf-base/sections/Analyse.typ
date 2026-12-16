@@ -10,11 +10,6 @@
         (item.ID, item.InDate, item.BrDate)
       }
     ),
-    caption: [Test of the table heading.],
-  )
-  par[Test for image install:]
-  figure(
-    image("../images/f62aa7c83c511e4f5a88b0f3e85a5b9d.jpg"),
-    caption: [Test of the Figure heading.],
+    caption: [rep.title],
   )
 }

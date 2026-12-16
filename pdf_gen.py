@@ -3,10 +3,11 @@ from pathlib import Path
 from oicana import Template
 template_bytes = Path("report-0.1.0.zip").read_bytes()
 report_data = {
-    "title": "Квартальный отчет за 4 квартал",
+    "title": "Отчет работы КИП",
     "date": "11.12.2026",
     "items": [
         { "ID": "111111", "InDate": "01.01.1970", "BrDate": "11.12.26" },
+        {"ID": "111111", "InDate": "01.01.1970", "BrDate": "11.12.26"},
         { "ID": "111112", "InDate": "01.01.1970", "BrDate": "11.11.26" },
         { "ID": "111113", "InDate": "01.01.1970", "BrDate": "11.10.26" }
     ]
