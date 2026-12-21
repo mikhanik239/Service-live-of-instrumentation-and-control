@@ -10,6 +10,6 @@
         (item.ID, item.InDate, item.BrDate)
       }
     ),
-    caption: [rep.title],
+    caption: rep.title,
   )
 }
