@@ -10,3 +10,8 @@ manifest_version = 1
 type = "json"
 key = "report_data"
 development = "data.json"
+
+[[tool.oicana.inputs]]
+type = "blob"
+key = "stamp_image"
+development = { file = "images/default_stamp.png" }
