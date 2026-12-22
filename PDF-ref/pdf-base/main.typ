@@ -6,6 +6,7 @@
 #import "sections/Analyse.typ": analyse
 
 #let rep = input.report_data
+
 #show: report.with(
   title: "Livetime of control and measuring device",
   author: "Mikhanik",
@@ -13,5 +14,6 @@
   email: rep.date,
   summary: "",
 )
+
 #include "sections/intro.typ"
-#analyse(rep)
+#analyse(rep, oicana-image)
